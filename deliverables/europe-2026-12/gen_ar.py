@@ -24,7 +24,7 @@ def wa(text):
 
 
 def fig(name, alt):
-    return f'<figure class="wp-block-image size-large"><img src="{IMG}{name}.jpg" alt="{alt}" loading="lazy" style="width:100%;height:auto;border-radius:12px"></figure>'
+    return f'<figure class="wp-block-image size-large"><img src="{IMG}{name}.jpg" alt="{alt}" loading="lazy" style="width:100%;height:auto;max-height:430px;object-fit:cover;border-radius:12px"></figure>'
 
 
 def table(head, rows):
@@ -69,7 +69,7 @@ P['drv'] = dict(
     slug='سيارة-مع-سائق-في-اوروبا', parent=None, fm='prague-old-town-square',
     title='سيارة مع سائق في أوروبا: براغ، فيينا، كراكوف، باريس وأمستردام',
     seo='سائق عربي في براغ وفيينا | سيارة مع سائق في أوروبا | أركاديا',
-    desc='سيارة خاصة مع سائق واستقبال مطار في براغ وفيينا وكراكوف وباريس وأمستردام، بدون حجز فندق. سائق يتكلم العربية في الجولات، والسعر يشمل الوقود والمواقف ورسوم الطرق.',
+    desc='سيارة خاصة مع سائق واستقبال مطار في براغ وفيينا وكراكوف وباريس وأمستردام، بدون حجز فندق. سائق يتكلم العربية في الجولات، والسعر يشمل الوقود والمواقف.',
     kw='سائق عربي في براغ', faq=q,
     content=(
         '<p>حجزتم الفندق بأنفسكم وتريدون من يستقبلكم في المطار ويأخذكم في الجولات؟ أركاديا توفر <strong>سيارة خاصة مع سائق</strong> واستقبالاً من المطار في خمس مدن أوروبية، بدون اشتراط حجز الفندق معنا. في جولات براغ وفيينا <strong>السائق يتكلم العربية</strong>، والسعر يشمل الوقود والمواقف ورسوم الطرق، فلا مفاجآت في الطريق.</p>'
