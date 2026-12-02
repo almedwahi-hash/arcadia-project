@@ -2912,9 +2912,28 @@
    "post 2485 /en/distinctive-tourist-trips-to-uzbekistan-2026-arcadia-tourist/": "had no H1 after an edit on 28 Nov (not from this log); H1 \"Uzbekistan Private Tours 2026 with Arcadia\" added to the Elementor text widget and content"
   },
   "observed_not_changed": "Redirection rules 42-51 (created 23-26 Nov, not from this log) send /poland-for-families-guide/ (post 7882) and /السياحة-في-بولندا-للعوائل/ (post 959) to the older post /السياحة-في-بولندا-للعوائل-أفضل-7-أماكن-س/. Both posts are still published, so the sitemap lists two URLs that redirect. Left as is: it looks like a deliberate merge.",
-  "crawl": "622 URLs all 200; hreflang 601 pairs, no problems; FAQ schema on 62 pages; Layla number on every page; only finding was the missing H1 above (fixed)",
+  "crawl": "after the articles: 632 URLs all 200; one H1 everywhere; hreflang 611 pairs, no problems; FAQ schema on 72 pages; Layla number on every page",
   "caches": "Elementor Clear Files & Data, LiteSpeed Purge All, Cloudflare Purge Everything (owner signed in to Cloudflare)",
   "search_console": "indexing requested and confirmed for 11 URLs: AR driver, Czech hub, Europe hub, Poland+Czech, Austria hub, Czech programmes, Czech+Austria; EN driver, Czech hub, Austria hub, Europe hub. Daily quota then exceeded. Left for the next day: AR three-country programme, EN Czech programmes, EN three route pages.",
-  "pending": "six blog articles (AR + EN); the Czech cost article needs approximate price figures from the owner"
+  "pending": "Czech cost article (needs approximate price figures from the owner); Search Console indexing for the 10 articles and the 5 pages left over (quota exceeded on 2 Dec); own trip photos to replace the licensed ones",
+  "articles": {
+   "source": "deliverables/europe-2026-12/gen_articles.py -> articles.json (no prices; FAQ schema; featured image hidden on the page; \"last updated\" line)",
+   "AR (cat 21 Travel tips; route also cat 19 Poland)": {
+    "8892": "/prague-family-guide/",
+    "8893": "/prague-day-trips/",
+    "8894": "/vienna-family-guide/",
+    "8895": "/hallstatt-salzburg-from-vienna/",
+    "8896": "/poland-czech-austria-route/"
+   },
+   "EN (cat 267; route also 255), Polylang translations": {
+    "8897": "/en/prague-for-families/",
+    "8901": "/en/day-trips-from-prague/",
+    "8905": "/en/vienna-for-families/",
+    "8909": "/en/hallstatt-and-salzburg-from-vienna/",
+    "8913": "/en/poland-czech-republic-austria-route/"
+   },
+   "inbound_links": "p.arcadia-read-also (\"من المدونة\" / \"From the blog\") inserted before the FAQ on pages 8819, 8823, 8820, 8821, 8826, 8822 and their EN versions 8844, 8860, 8848, 8852, 8872, 8856; generators updated to match",
+   "publishing_note": "for posts, the block-editor editPost({content}) call saved an empty body on the five EN posts (it worked for pages). Content was then set through REST. When creating a Polylang translation of a post, set the content through REST after the editor save and check its length."
+  }
  }
 }

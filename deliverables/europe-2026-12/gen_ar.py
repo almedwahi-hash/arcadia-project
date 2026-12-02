@@ -318,6 +318,14 @@ DESC = {
 }
 for k, d in DESC.items():
     P[k]['desc'] = d
+# "From the blog" line before the FAQ (added on the site on 2 Dec 2026 after the articles were published)
+BLOG = {'prague': ('prague-family-guide/', 'دليل براغ للعوائل'), 'trips': ('prague-day-trips/', 'رحلات يوم من براغ'), 'vienna': ('vienna-family-guide/', 'دليل فيينا للعوائل'),
+        'hall': ('hallstatt-salzburg-from-vienna/', 'هالشتات وسالزبورغ من فيينا'), 'route': ('poland-czech-austria-route/', 'أفضل خط سير بين بولندا والتشيك والنمسا')}
+ALSO = {'cz': ['prague', 'trips', 'route'], 'czp': ['prague', 'trips'], 'at': ['vienna', 'hall'], 'eu': ['route', 'prague', 'vienna'], 'all3': ['route'], 'drv': ['trips', 'hall']}
+for k, keys in ALSO.items():
+    para = '<p class="arcadia-read-also"><strong>من المدونة:</strong> ' + ' · '.join(f'<a href="{S}{BLOG[x][0]}">{BLOG[x][1]}</a>' for x in keys) + '.</p>'
+    assert '<h2>أسئلة شائعة</h2>' in P[k]['content']
+    P[k]['content'] = P[k]['content'].replace('<h2>أسئلة شائعة</h2>', para + '<h2>أسئلة شائعة</h2>')
 for k, v in P.items():
     v['content'] ='<!-- arcadia-europe-2026-12 -->\n<article class="arcadia-europe-2026" lang="ar" dir="rtl">\n' + v['content'] + '\n</article>\n' + faq_ld(v['faq'])
     v.pop('faq')

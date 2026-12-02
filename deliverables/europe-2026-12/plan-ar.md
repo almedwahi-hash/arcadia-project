@@ -1,6 +1,6 @@
 # خطة إضافة وجهات أوروبا — arcadia-tour.com (2 ديسمبر 2026)
 
-**الحالة:** مسودة تخطيط فقط. لم يُنفَّذ شيء على الموقع. التنفيذ يبدأ عند كلمة المالك «ابدأ».
+**الحالة:** نُفِّذت في 2 ديسمبر 2026 بعد كلمة المالك «ابدأ»: الصفحات الست عشرة والقائمة والروابط وعشرة مقالات. الروابط الإنجليزية النهائية: `/en/tourism-in-czech-republic/`، `/en/tourism-in-austria/`، `/en/europe-multi-country-trips/`، `/en/private-driver-in-europe/`. المتبقي: مقال تكلفة التشيك (ينتظر أرقام المالك). التفاصيل في القسم 41 من ملف الحالة.
 
 **المصادر:** `Arcadia_Europe_Website_SEO_Brief.md` و`Arcadia_Europe_Programs_For_Website.xlsx` و`Arcadia_Europe_Tour_Days.xlsx` (من مجلد التنزيلات عند المالك)، وإجابات المالك على الأسئلة الأربعة.
 

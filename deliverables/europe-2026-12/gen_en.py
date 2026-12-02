@@ -305,6 +305,14 @@ def fix(t):
     return t
 
 
+# "From the blog" line before the FAQ (added on the site on 2 Dec 2026 after the articles were published)
+BLOG = {'prague': ('prague-for-families/', 'Prague for families'), 'trips': ('day-trips-from-prague/', 'Day trips from Prague'), 'vienna': ('vienna-for-families/', 'Vienna for families'),
+        'hall': ('hallstatt-and-salzburg-from-vienna/', 'Hallstatt and Salzburg from Vienna'), 'route': ('poland-czech-republic-austria-route/', 'The best route between Poland, the Czech Republic and Austria')}
+ALSO = {'cz': ['prague', 'trips', 'route'], 'czp': ['prague', 'trips'], 'at': ['vienna', 'hall'], 'eu': ['route', 'prague', 'vienna'], 'all3': ['route'], 'drv': ['trips', 'hall']}
+for k, keys in ALSO.items():
+    para = '<p class="arcadia-read-also"><strong>From the blog:</strong> ' + ' · '.join(f'<a href="{S}{BLOG[x][0]}">{BLOG[x][1]}</a>' for x in keys) + '.</p>'
+    assert '<h2>Frequently asked questions</h2>' in P[k]['content']
+    P[k]['content'] = P[k]['content'].replace('<h2>Frequently asked questions</h2>', para + '<h2>Frequently asked questions</h2>')
 for k, v in P.items():
     v['desc'] = DESC[k]
     for f in ('title', 'seo', 'desc', 'content'):
