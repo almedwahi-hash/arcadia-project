@@ -3000,5 +3000,28 @@
   "unchanged": "Europe section keeps Austria, multi-country trips and the driver page; Austria not separated; sitemap unchanged (no new URLs)",
   "caches": "Elementor Clear Files & Data, LiteSpeed Purge All, Cloudflare Purge Everything",
   "crawl": "632 رابطاً كلها سليمة (200)، لا روابط داخلية مكسورة، عنوان H1 واحد في كل صفحة، لا أخطاء PHP، hreflang 611 زوجاً بلا مشاكل، رقم ليلى في كل الصفحات."
+ },
+ "search_console_2026-12-03": {
+  "owner_instruction": "send the remaining indexing requests",
+  "result": "no request went through: Search Console answered \"Quota Exceeded\" on the second URL (the first, the Arabic three-country page, showed no confirmation either). The daily quota had not reset since the 11 requests of 2 Dec.",
+  "done_instead": "sitemap_index.xml resubmitted in the Sitemaps report (it was last read on 1 Dec with 606 URLs, before the 26 new URLs); Google confirmed \"Sitemap submitted successfully\"",
+  "still_to_request (15)": [
+   "/رحلات-اوروبا/بولندا-التشيك-النمسا/",
+   "/en/tourism-in-czech-republic/czech-republic-tour-programmes/",
+   "/en/europe-multi-country-trips/poland-and-czech-republic/",
+   "/en/europe-multi-country-trips/czech-republic-and-austria/",
+   "/en/europe-multi-country-trips/poland-czech-republic-austria/",
+   "/prague-family-guide/",
+   "/prague-day-trips/",
+   "/vienna-family-guide/",
+   "/hallstatt-salzburg-from-vienna/",
+   "/poland-czech-austria-route/",
+   "/en/prague-for-families/",
+   "/en/day-trips-from-prague/",
+   "/en/vienna-for-families/",
+   "/en/hallstatt-and-salzburg-from-vienna/",
+   "/en/poland-czech-republic-austria-route/"
+  ],
+  "note": "the quota allows about 10 requests a day, so the 15 need two days"
  }
 }
