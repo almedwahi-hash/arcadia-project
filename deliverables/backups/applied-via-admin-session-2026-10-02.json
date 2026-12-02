@@ -3031,5 +3031,32 @@
   "real_gap_fixed": "point 4: the block \"خطط رحلتك مع أركاديا / وجهاتنا النشطة\" printed after the footer on Arabic hub pages and some blog posts listed five destinations. Code Snippets 21 \"Arcadia Pillar SEO Engine\" and 22 \"Arcadia Blog SEO Engine\": one line added to each $destinations array after Poland: 'التشيك' => '/السياحة-في-التشيك/'. Verified on /destinations/, /poland-guide/ and /poland-family-trip-cost/. English pages have no such block.",
   "menus_confirmed": "Czech top-level in the desktop and mobile menus, Arabic and English; English \"Destinations\" links to /en/destinations-en/",
   "caches": "Elementor Clear Files & Data, LiteSpeed Purge All, Cloudflare Purge Everything, all repeated after the fix"
+ },
+ "poland_content_review_2026-12-03": {
+  "source": "owner's review notes on the older Poland content; no URL changed; snapshots before the edits in deliverables/backups/poland-pages-before-2026-12-03/",
+  "155 AR Poland hub (Elementor + raw)": {
+   "europe box": "already had four links (Poland+Czech 11 days, three countries 13 days, Europe hub, driver); \"السياحة في التشيك\" added, so all five requested links are there",
+   "faq": "\"هل يمكن دمج بولندا مع دولة أخرى؟\": the word \"التشيك\" now links to /رحلات-اوروبا/بولندا-والتشيك/ (visible FAQ only)",
+   "links_checked": "all 43 internal links on the page return 200, including the five reported as cut (Krakow guide, Zakopane guide, family guide, cities page, Zakopane lodges); their slugs are long Arabic slugs truncated by WordPress, not broken links",
+   "prices": "USD prices and the programmes table left untouched at the owner's request (the table still lists Warsaw-based programmes)"
+  },
+  "3334 AR /poland-guide/ (Elementor + raw)": {
+   "car": "heading \"استئجار سيارة – الأنسب لبولندا\" -> \"سيارة خاصة مع سائق – الأنسب للعوائل\"; paragraph rewritten: private car with driver is the best fit for families (link to the driver page), self-drive rental is an extra option; the travel tip \"السيارة\" reworded the same way",
+   "tolls": "contradiction removed: most motorways are free for cars, with tolls on some sections (parts of A1, A2 and A4 Katowice–Krakow)",
+   "tips_count": "\"12 نصيحة\" -> \"11 نصيحة\" in the stat tile, the table of contents and the section heading (the section has 11 tips)",
+   "currency": "\"1 زلوتي ≈ 0.93 هللة سعودي ≈ 0.23 دولار. 100 زلوتي = 23 دولار\" -> \"1 زلوتي ≈ 0.92 ريال سعودي ≈ 0.24 دولار (سعر تقريبي، ديسمبر 2026). 100 زلوتي = 24 دولاراً\"; rate checked on 2 Dec 2026: 1 PLN = 0.918 SAR = 0.245 USD (open.er-api.com)",
+   "zurek": "\"Żurek (حساء ببيرة فاسدة)\" -> \"Żurek (شوربة من طحين الجاودار المخمّر تُقدَّم عادة مع نقانق الخنزير)\"; it stays in the avoid list because of the pork sausage",
+   "route_14_days": "links added to the 13-day programme, the Czech hub and the Austria hub"
+  },
+  "3374 EN /en/poland-guide-en/ (raw)": "same points where present: car wording in the intro and the tip (heading \"Car Rental\" -> \"Private car with a driver\"), \"No toll roads\" removed, rate 0.93 -> 0.92 SAR, links on the 14-day route. It has no numbered tips heading and no wrong zurek description.",
+  "2474 EN /en/tourism-in-poland/ (raw)": {
+   "7 days": "\"Warsaw (3) → Krakow (2) → Zakopane (2)\" -> \"Krakow (3) → Zakopane (4) … Warsaw can be added as an optional extension\"",
+   "10 days": "\"adds Wroclaw or Gdansk, or two extra nights in a Zakopane chalet\" -> the approved programme: Krakow (3), Zakopane (4), Krakow (2); Warsaw or Gdansk on request",
+   "faq": "answer about combining Poland with another country now links to the 11-day and 13-day route pages",
+   "europe box": "\"Tourism in the Czech Republic\" added"
+  },
+  "EN menu 270": "year removed from five labels: Comprehensive Guangzhou / Saint Petersburg / Almaty / Moscow / Poland Guide (items 3495-3499); page titles untouched",
+  "Prague day-trips article (8893 AR, 8901 EN)": "\"The town is flat and calm\" -> \"The centre is easy to walk and calm\" (and the Arabic equivalent); EN SEO title -> \"Day Trips from Prague: Karlovy Vary, Cesky Krumlov, Dresden\" (59)",
+  "caches": "Elementor Clear Files & Data, LiteSpeed Purge All, Cloudflare Purge Everything; every point verified as an anonymous phone visitor; JSON-LD on the four pages still parses"
  }
 }
