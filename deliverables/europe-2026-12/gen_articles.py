@@ -142,7 +142,7 @@ add('trips', 'ar', 'prague-day-trips', 'رحلات يوم من براغ: كار�
         ['قلعتا كارلشتاين وكونوبيشته', 'قريبة من براغ', 'نحو 7 ساعات', 'الأطفال ومحبي القلاع'],
         ['منتجع شبيندلروف ملين', 'نحو 150 كم', 'نحو 10 ساعات', 'الثلج والتزلج من ديسمبر إلى مارس']], 'ar')
     + '<h2>كارلوفي فاري: مدينة الينابيع الحارة</h2>' + fig('karlovy-vary', 'شارع في مدينة كارلوفي فاري')
-    + '<p>أشهر رحلة من براغ وأسهلها. تمشون بين الأروقة التاريخية المبنية فوق الينابيع المعدنية، وتتذوقون مياهها من الأكواب الخزفية الخاصة، ثم تصعدون بالقطار الجبلي إلى برج ديانا لإطلالة على المدينة والغابات. المدينة مستوية وهادئة ومناسبة لكبار السن والأطفال.</p>'
+    + '<p>أشهر رحلة من براغ وأسهلها. تمشون بين الأروقة التاريخية المبنية فوق الينابيع المعدنية، وتتذوقون مياهها من الأكواب الخزفية الخاصة، ثم تصعدون بالقطار الجبلي إلى برج ديانا لإطلالة على المدينة والغابات. وسط المدينة سهل المشي وهادئ ومناسب لكبار السن والأطفال.</p>'
     + '<h2>تشيسكي كروملوف: المدينة التاريخية</h2>' + fig('cesky-krumlov', 'مدينة تشيسكي كروملوف من الأعلى')
     + '<p>مدينة صغيرة مدرجة في قائمة اليونسكو، يلتف حولها نهر فلتافا وتعلوها قلعة وبرج ملون. الطريق أطول، فاليوم يبدأ مبكراً، لكنها أجمل رحلة في التشيك. تمشون في الأزقة الحجرية وتصعدون إلى ساحات القلعة، مع وقت حر للمقاهي والتصوير.</p>'
     + '<h2>درسدن: يوم في ألمانيا</h2><p>تعبرون الحدود إلى ألمانيا بالتأشيرة نفسها. في درسدن المدينة القديمة وكنيسة فراونكيرشه وقصر تسفينغر وضفاف نهر الإلبه، وفي الشتاء سوق ميلاد من أقدم أسواق ألمانيا. خذوا جوازات السفر معكم.</p>'
@@ -159,7 +159,7 @@ add('trips', 'ar', 'prague-day-trips', 'رحلات يوم من براغ: كار�
     ('أضيفوا رحلات اليوم إلى برنامجكم', 'أرسلوا تاريخ السفر وعدد الأفراد والرحلات التي تعجبكم، ونرسل لكم البرنامج والسعر خلال يوم عمل.', 'مرحباً أركاديا، أريد رحلات يوم من براغ'))
 
 add('trips', 'en', 'day-trips-from-prague', 'Day Trips from Prague: Karlovy Vary, Cesky Krumlov and Dresden',
-    'Day Trips from Prague: Karlovy Vary, Cesky Krumlov | Arcadia',
+    'Day Trips from Prague: Karlovy Vary, Cesky Krumlov, Dresden',
     'The best day trips from Prague by private car: Karlovy Vary, Cesky Krumlov, Dresden, Kutna Hora and the castles, with distances and who each one suits.',
     'day trips from Prague', 'karlovy-vary', EN_C,
     '<p>The best of the Czech Republic outside Prague lies one to two and a half hours away by car, so you visit in a day and return to the same hotel. These are the main <strong>day trips from Prague</strong>, with the distance, the length of the day and who each one suits.</p>'
@@ -171,7 +171,7 @@ add('trips', 'en', 'day-trips-from-prague', 'Day Trips from Prague: Karlovy Vary
         ['Karlstejn and Konopiste castles', 'close to Prague', 'about 7 hours', 'Children and castle lovers'],
         ['Spindleruv Mlyn resort', 'about 150 km', 'about 10 hours', 'Snow and skiing, December to March']], 'en')
     + '<h2>Karlovy Vary: the town of hot springs</h2>' + fig('karlovy-vary', 'A street in Karlovy Vary')
-    + '<p>The best-known and easiest trip from Prague. You walk among the historic colonnades built over the mineral springs, taste the water from the special porcelain cups, then take the funicular up to Diana Tower for the view over the town and forests. The town is flat and calm, good for grandparents and children.</p>'
+    + '<p>The best-known and easiest trip from Prague. You walk among the historic colonnades built over the mineral springs, taste the water from the special porcelain cups, then take the funicular up to Diana Tower for the view over the town and forests. The centre is easy to walk and calm, good for grandparents and children.</p>'
     + '<h2>Cesky Krumlov: the historic town</h2>' + fig('cesky-krumlov', 'Cesky Krumlov from above')
     + '<p>A small UNESCO-listed town wrapped by the Vltava, with a castle and a painted tower above it. The road is longer, so the day starts early, but it is the most beautiful trip in the country. You walk the cobbled lanes and climb to the castle courtyards, with free time for cafes and photos.</p>'
     + '<h2>Dresden: a day in Germany</h2><p>You cross into Germany on the same visa. Dresden offers the old town, the Frauenkirche, the Zwinger palace and the banks of the Elbe, and in winter one of the oldest Christmas markets in Germany. Take your passports with you.</p>'
