@@ -66,7 +66,7 @@ q = [('Does the driver speak Arabic?', 'On the day tours in Prague and Vienna th
      ('Can the car take us between countries?', 'Yes. We drive you by private car from Zakopane to Prague (about 540 km) and from Prague to Vienna (about 330 km) within one trip and one Schengen visa.')]
 P['drv'] = dict(slug='private-driver-in-europe', parent=None, fm='prague-old-town-square',
     title='Private Driver in Europe: Prague, Vienna, Krakow, Paris and Amsterdam',
-    seo='Private Driver in Prague and Vienna, Arabic-Speaking | Arcadia',
+    seo='Private Driver in Prague, Vienna, Paris, Amsterdam | Arcadia',
     desc='Private car with a driver and airport pick-up in Prague, Vienna, Krakow, Paris and Amsterdam, with no hotel booking needed. Arabic-speaking tour drivers; fuel, parking and tolls included.',
     kw='private driver in Prague', faq=q, content=(
         '<p>Booked your own hotel and need someone to meet you at the airport and drive you on the tours? Arcadia provides a <strong>private car with a driver</strong> and airport pick-up in five European cities, with no requirement to book the hotel through us. On the Prague and Vienna day tours <strong>the driver speaks Arabic</strong>, and the price includes fuel, parking and road tolls, so there are no surprises on the road.</p>'
@@ -288,8 +288,27 @@ DESC = {
     'czat': 'An 8-day Czech Republic and Austria itinerary: Prague, Karlovy Vary and Cesky Krumlov, then Vienna, Schonbrunn and the Prater, by private car.',
     'all3': 'A 13-day Poland, Czech Republic and Austria trip: Krakow and Zakopane, Prague and Karlovy Vary, then Vienna, by private car on one Schengen visa.',
 }
+
+
+def fix(t):
+    # A site snippet rewrites the exact phrase "Arabic-speaking" to "English-speaking" on English pages,
+    # so the claim is worded as "speaks Arabic" instead.
+    for a, b in [('an <strong>Arabic-speaking driver on the tours</strong>', 'a <strong>driver who speaks Arabic on the tours</strong>'),
+                 ('an Arabic-speaking tour driver', 'a tour driver who speaks Arabic'),
+                 ('an Arabic-speaking driver', 'a driver who speaks Arabic'),
+                 ('Arabic-speaking tour drivers; fuel', 'Tour drivers speak Arabic; fuel'),
+                 ('Arabic-speaking tour drivers', 'tour drivers who speak Arabic'),
+                 ('Arabic-speaking driver on tours', 'Driver speaks Arabic on tours'),
+                 ('Arabic- or English-speaking driver, subject to availability', 'Driver speaks Arabic or English, subject to availability')]:
+        t = t.replace(a, b)
+    assert 'arabic-speaking' not in t.lower(), t[:80]
+    return t
+
+
 for k, v in P.items():
     v['desc'] = DESC[k]
+    for f in ('title', 'seo', 'desc', 'content'):
+        v[f] = fix(v[f])
     assert len(v['desc']) <= 158 and len(v['seo']) <= 65, k
     v['content'] ='<!-- arcadia-europe-2026-12 -->\n<article class="arcadia-europe-2026" lang="en" dir="ltr">\n' + v['content'] + '\n</article>\n' + faq_ld(v['faq'])
     v.pop('faq')
