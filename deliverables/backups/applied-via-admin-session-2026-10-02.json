@@ -3058,5 +3058,21 @@
   "EN menu 270": "year removed from five labels: Comprehensive Guangzhou / Saint Petersburg / Almaty / Moscow / Poland Guide (items 3495-3499); page titles untouched",
   "Prague day-trips article (8893 AR, 8901 EN)": "\"The town is flat and calm\" -> \"The centre is easy to walk and calm\" (and the Arabic equivalent); EN SEO title -> \"Day Trips from Prague: Karlovy Vary, Cesky Krumlov, Dresden\" (59)",
   "caches": "Elementor Clear Files & Data, LiteSpeed Purge All, Cloudflare Purge Everything; every point verified as an anonymous phone visitor; JSON-LD on the four pages still parses"
+ },
+ "poland_programmes_table_decision_2026-12-03": {
+  "owner_decision": "remove prices from the Arabic Poland hub table and the family-cost line; price is sent on request within one working day; unify programmes with the approved ones (private car with driver, no train, longest stay in Zakopane); Warsaw and Gdansk only as optional add-ons; English page: name the Krakow 3 + Zakopane 4 programme \"8 days / 7 nights\" and remove its USD family cost; no URL change",
+  "155 AR hub (Elementor + raw)": {
+   "heading": "\"برامج أركاديا في بولندا والأسعار التقريبية\" -> \"برامج أركاديا في بولندا\"",
+   "table": "price column removed (was: من 800 / 1,100 / 1,400 / 650 دولار); new column \"توزيع الليالي\": كراكوف وزاكوباني 6/5 (كراكوف 2 + زاكوباني 3); بولندا الكلاسيكية 8/7 (زاكوباني 4 + كراكوف 3); بولندا الشاملة 10/9 (كراكوف 3 + زاكوباني 4 + كراكوف 2, linked to the programmes page); شتاء زاكوباني 5/4 unchanged; \"بالقطار السريع\" and Warsaw/Gdansk removed from the rows",
+   "under_table": "line: Warsaw and Gdansk are optional on request; \"لا نذكر الأسعار في صفحات البرامج. نرسل لكم السعر خلال يوم عمل…\" with WhatsApp and offers buttons; cost article link kept (\"لفكرة عن التكلفة اليومية\")",
+   "faq": "\"كم تكلفة أسبوع لعائلة من 4 أفراد؟\": \"3,000 إلى 4,500 دولار\" removed; answer now says the price is sent within one working day and links to the cost guide"
+  },
+  "2474 EN hub (raw)": {
+   "itineraries": "\"7 days\" -> \"8 days / 7 nights\"; \"10 days\" -> \"10 days / 9 nights\"; new first line \"6 days / 5 nights: Krakow (2) → Zakopane (3)\" to match the Arabic table; \"Winter 5 days: Krakow (2) → Zakopane (3)\" (five nights under a five-day name) -> \"Winter, 5 days / 4 nights: Zakopane with Krakow\"",
+   "cost": "USD family cost (2,600–3,900 / 2,000–3,000) removed; replaced with the price-on-request wording, the two cost-guide links and WhatsApp / Offers buttons"
+  },
+  "schema": "checked on both pages: JSON-LD parses and contains no prices and no old itinerary",
+  "unchanged": "the cost articles (AR /poland-family-trip-cost/ and the two English cost guides)",
+  "caches": "Elementor, LiteSpeed, Cloudflare purged; verified as an anonymous phone visitor"
  }
 }
