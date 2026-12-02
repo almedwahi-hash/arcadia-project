@@ -2978,10 +2978,20 @@
    "owner_decision (3 Dec)": "restore all destinations on the Arabic home page",
    "applied": "Elementor html widget 455cf1b: four cards added after Russia (Poland, Czech Republic, Uzbekistan, China), cloned from the Russia card with the images used on the destinations page, each linking to its hub; hero line and section description now list the six destinations; stat \"وجهتان سياحيتان\" -> \"6 وجهات سياحية\". Czech card link text set to \"استكشف برامج التشيك ←\" because the site script that relabels the cards does not know the Czech card.",
    "snapshot_before": "deliverables/backups/destinations-pages-before-2026-12-03/home-ar-live.html",
-   "seo_title (owner asked on 3 Dec)": {
-    "old": "أركاديا السياحية | رحلات كازاخستان وروسيا للعائلات",
-    "new": "رحلات أركاديا: كازاخستان وروسيا وبولندا والتشيك وأوزبكستان والصين (65 chars; _yoast_wpseo_title on page 18)",
-    "description": "unchanged; it lists Kazakhstan, Russia, Poland and Uzbekistan, not the Czech Republic or China"
+   "seo_title_and_description (final, 3 Dec)": {
+    "owner": "asked for my view on what is best for SEO and whether the six-country title is too long",
+    "search_console (home page, last 3 months)": "64 clicks, 1.28K impressions, average position 5.9; the queries are brand searches only: \"شركة اركاديا للسياحة\" (87 impressions, position 3.7), \"شركة اركاديا\" (74, 6.8), \"اركاديا\" (74, 8.0), \"اركاديا تورز\" (50, 7.1), \"شركه اركاديا تورز\" (24, 5.8). No destination query reaches the home page.",
+    "decision": "brand first, destinations in the description (the hub pages rank for the country names)",
+    "title": {
+     "first (before 3 Dec)": "أركاديا السياحية | رحلات كازاخستان وروسيا للعائلات",
+     "second (65 chars, a few hours)": "رحلات أركاديا: كازاخستان وروسيا وبولندا والتشيك وأوزبكستان والصين",
+     "final (61 chars)": "شركة أركاديا للسياحة | أركاديا تورز: رحلات عائلية إلى 6 وجهات"
+    },
+    "description": {
+     "old": "برامج سياحية عائلية إلى كازاخستان وروسيا وبولندا وأوزبكستان تشمل الفنادق والتنقلات والجولات مع سائق ومرشد. اطلب برنامجك عبر واتساب. لا نقدم خدمات التأشيرات.",
+     "new (158 chars)": "برامج عائلية إلى كازاخستان وروسيا وبولندا والتشيك وأوزبكستان والصين تشمل الفنادق والتنقلات والجولات مع سائق. اطلب برنامجك عبر واتساب. لا نقدم خدمات التأشيرات."
+    },
+    "follow_up": "compare the home page position for the brand queries in Search Console in about four weeks"
    }
   },
   "explore_more_block": "WPCode snippet 3849 \"Internal Linking — cornerstone block\": added 8819 => \"السياحة في التشيك\" after Poland in the Arabic list and 8844 => \"Tourism in the Czech Republic\" in the English list. The block shows at the bottom of every page (the site footer itself has only the copyright line).",
