@@ -3023,5 +3023,13 @@
    "/en/poland-czech-republic-austria-route/"
   ],
   "note": "the quota allows about 10 requests a day, so the 15 need two days"
+ },
+ "stale_copy_report_2026-12-03": {
+  "report": "reviewer saw old versions of inner pages (nine points) while the home page and the Poland programmes page looked updated",
+  "checked": "anonymous fetches with five user agents (desktop Chrome, iPhone, Android, Googlebot, plain client), an independent fetch from outside this computer, and the in-app browser with no login at phone width",
+  "result": "eight of the nine points were already live for visitors; Cloudflare answered MISS then HIT with fresh Last-Modified, so no stale copy was being served. The reviewer was most likely reading older copies held by their own browser or checking tool (their first review had the same lag on the Poland page).",
+  "real_gap_fixed": "point 4: the block \"خطط رحلتك مع أركاديا / وجهاتنا النشطة\" printed after the footer on Arabic hub pages and some blog posts listed five destinations. Code Snippets 21 \"Arcadia Pillar SEO Engine\" and 22 \"Arcadia Blog SEO Engine\": one line added to each $destinations array after Poland: 'التشيك' => '/السياحة-في-التشيك/'. Verified on /destinations/, /poland-guide/ and /poland-family-trip-cost/. English pages have no such block.",
+  "menus_confirmed": "Czech top-level in the desktop and mobile menus, Arabic and English; English \"Destinations\" links to /en/destinations-en/",
+  "caches": "Elementor Clear Files & Data, LiteSpeed Purge All, Cloudflare Purge Everything, all repeated after the fix"
  }
 }
