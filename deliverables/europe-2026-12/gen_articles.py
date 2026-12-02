@@ -96,7 +96,7 @@ add('prague', 'ar', 'prague-family-guide', 'السياحة في براغ للع�
 
 add('prague', 'en', 'prague-for-families', 'Prague for Families: A Practical Guide for Gulf Travellers',
     'Prague for Families: What to See and How Long | Arcadia',
-    'Prague for families: the main sights, how many days you need, where to stay, halal food, the best season, and a private car with a driver on the tours.',
+    'Prague for families: the main sights, how many days you need, where to stay, halal food, and a private car with an Arabic or English speaking driver.',
     'Prague for families', 'prague-old-town-square', EN_C,
     '<p><strong>Prague</strong> is one of the easiest European capitals for a family: the historic centre is compact and walkable, prices are below Western Europe, and the best day trips need no change of hotel. This guide answers what Gulf families ask before they travel: what to see, how long to stay, where to sleep and what to eat.</p>'
     + fig('prague-old-town-square', 'Old Town Square in Prague')
@@ -115,7 +115,7 @@ add('prague', 'en', 'prague-for-families', 'Prague for Families: A Practical Gui
     + ul(['<strong>Old Town (Prague 1):</strong> everything is within walking distance; it is the most expensive and the busiest.', '<strong>New Town near Wenceslas Square:</strong> close to halal restaurants and shopping, and right for most families.', '<strong>Mala Strana below the castle:</strong> quiet and beautiful, but the cobbled streets are hard work with a pushchair.'])
     + '<p>Serviced apartments work well for larger families. Tell us the number of travellers and the children\'s ages and we suggest what fits your budget.</p>'
     + '<h2>Halal food and prayer</h2><p>Central Prague has Turkish, Arab and Indian halal restaurants, mostly around Wenceslas Square and the Old Town. The city has a prayer room in the centre and a mosque in the suburbs. On day trips outside Prague the choice is smaller, so your driver points you to suitable restaurants, or you take food with you.</p>'
-    + '<h2>Getting around</h2><p>The centre is walkable, and trams and the metro are well organised and cheap. With children and bags, and for day trips outside the city, a private car is easier. On Arcadia tours the driver speaks Arabic, and the price includes fuel, parking and road tolls. Airport transfer drivers speak English.</p>'
+    + '<h2>Getting around</h2><p>The centre is walkable, and trams and the metro are well organised and cheap. With children and bags, and for day trips outside the city, a private car is easier. On Arcadia tours you choose an Arabic or English speaking driver, and the price includes fuel, parking and road tolls. Airport transfer drivers speak English.</p>'
     + fig('prague-panorama', 'Prague panorama over the Vltava')
     + '<h2>Best time to visit Prague</h2>'
     + ul(['<strong>May to September:</strong> mild weather and long days, the family season.', '<strong>Late November and December:</strong> Christmas markets in the squares, and real cold.', '<strong>January to March:</strong> cold, snow and calmer prices, with skiing at Spindleruv Mlyn.', '<strong>April and October:</strong> fewer crowds and pleasant weather.'])
@@ -124,7 +124,7 @@ add('prague', 'en', 'prague-for-families', 'Prague for Families: A Practical Gui
     + f'<p>Read next: <a href="{E["trips"]}">day trips from Prague</a>, <a href="{E["cz"]}">Tourism in the Czech Republic</a> and the <a href="{E["czat"]}">8-day Czech Republic and Austria programme</a>.</p>',
     [('Is Prague suitable for Gulf families?', 'Yes. The city is safe, the centre is walkable, there are activities for children and halal restaurants in the centre, and the day trips are short.'),
      ('How many days do I need in Prague?', 'Three days for the city itself, and five to six if you add Karlovy Vary and Cesky Krumlov.'),
-     ('Is language a problem?', 'English is understood in hotels and tourist restaurants. On Arcadia tours the driver speaks Arabic.'),
+     ('Is language a problem?', 'English is understood in hotels and tourist restaurants. On Arcadia tours you choose an Arabic or English speaking driver.'),
      ('Do we need a car inside Prague?', 'The centre is walkable, but a private car is easier with children and for the castle and shopping, and it is essential for day trips outside the city.')],
     ('Plan your Prague trip with Arcadia', 'Send your dates, the number of travellers and the children\'s ages, and we send the programme and price within one working day.', 'Hello Arcadia, I would like a Prague programme for my family'))
 
@@ -179,7 +179,7 @@ add('trips', 'en', 'day-trips-from-prague', 'Day Trips from Prague: Karlovy Vary
     + ul(['<strong>Kutna Hora:</strong> the historic silver town and St Barbara\'s Cathedral; a few hours are enough.', '<strong>Karlstejn and Konopiste:</strong> a Gothic castle on a forest hill, then a chateau with gardens. Good with children.', '<strong>Spindleruv Mlyn:</strong> a mountain resort with a cable car and views, and skiing and sledging in winter.'])
     + '<h2>How to choose</h2>'
     + ul(['<strong>One day:</strong> Karlovy Vary.', '<strong>Two days:</strong> Karlovy Vary and Cesky Krumlov, both in our core programme.', '<strong>Small children:</strong> Karlstejn or Kutna Hora, because the drive is short.', '<strong>Winter:</strong> Dresden for the Christmas market, or Spindleruv Mlyn for snow.'])
-    + '<h2>Why by private car?</h2><p>Trains and buses reach these towns, but they take longer and involve changes and a walk from the station. By private car you leave from the hotel door and return to it, and stop when you like. On Arcadia tours the driver speaks Arabic; the price includes fuel, parking and road tolls, and does not include entrance tickets or cable cars.</p>'
+    + '<h2>Why by private car?</h2><p>Trains and buses reach these towns, but they take longer and involve changes and a walk from the station. By private car you leave from the hotel door and return to it, and stop when you like. On Arcadia tours you choose an Arabic or English speaking driver; the price includes fuel, parking and road tolls, and does not include entrance tickets or cable cars.</p>'
     + f'<p>The day-by-day plan is in <a href="{E["czp"]}">Czech Republic tour programmes</a>. If you booked your own hotel and only need the car: <a href="{E["drv"]}">private driver in Europe</a>. See also <a href="{E["prague"]}">Prague for families</a>.</p>',
     [('How far is Karlovy Vary from Prague?', 'About 130 km, roughly two hours by car each way. The whole trip takes about 8 hours.'),
      ('Is Cesky Krumlov worth a full day?', 'Yes. It is about 175 km away and the day takes about 10 hours, and it is the most beautiful small town in the country.'),
@@ -238,7 +238,7 @@ add('vienna', 'en', 'vienna-for-families', 'Vienna for Families: A Guide for Gul
     + '<h2>Where should a family stay?</h2>'
     + ul(['<strong>1st district (the centre):</strong> all the sights are within walking distance; it is the most expensive.', '<strong>Mariahilf (6th and 7th districts):</strong> near the shopping street, with calmer prices.', '<strong>Leopoldstadt (2nd district):</strong> near the Prater, and good for families.'])
     + '<h2>Halal food and prayer</h2><p>Halal restaurants are plentiful in Vienna, especially Turkish and Arab ones, in most districts. The city has an Islamic centre with a large mosque by the Danube, and other mosques. On the Hallstatt and Salzburg day trips the choice is smaller, so plan for that.</p>'
-    + '<h2>Getting around</h2><p>Vienna\'s metro and trams are excellent. With a family and bags we provide a van with a driver for up to 7 people; the driver speaks Arabic on the tours, and the price includes fuel, parking and road tolls. Airport transfer drivers speak English.</p>'
+    + '<h2>Getting around</h2><p>Vienna\'s metro and trams are excellent. With a family and bags we provide a van with a driver for up to 7 people; you choose an Arabic or English speaking driver on the tours, and the price includes fuel, parking and road tolls. Airport transfer drivers speak English.</p>'
     + '<h2>Best time to visit Vienna</h2>'
     + ul(['<strong>May to September:</strong> the best time for gardens, lakes and the Hallstatt trip.', '<strong>Late November and December:</strong> Christmas markets in front of the City Hall and Schonbrunn.', '<strong>Winter:</strong> the city is calm and beautiful; daylight is short for the long day trips.'])
     + f'<p>Read next: <a href="{E["hall"]}">Hallstatt and Salzburg from Vienna</a>, <a href="{E["at"]}">Tourism in Austria</a> and the <a href="{E["czat"]}">8-day Czech Republic and Austria programme</a>.</p>',

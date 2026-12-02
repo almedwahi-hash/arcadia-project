@@ -59,7 +59,7 @@ VISA = 'The Czech Republic, Austria and Poland are all in the Schengen area, so 
 
 P = {}
 
-q = [('Does the driver speak Arabic?', 'On the day tours in Prague and Vienna the driver speaks Arabic. Airport transfer drivers speak English. In Krakow and Zakopane the driver speaks Arabic or English depending on availability, and in Paris and Amsterdam we confirm the driver\'s language when you book.'),
+q = [('Does the driver speak Arabic or English?', 'You choose. On the day tours in Prague, Vienna, Krakow and Zakopane we provide an Arabic speaking driver or an English speaking driver; tell us your preference when you book and we confirm it. Airport transfer drivers speak English. In Paris and Amsterdam we confirm the language of the driver when you book.'),
      ('Can I book the car and airport pick-up without a hotel?', 'Yes. This service is for travellers who booked their own hotel and only need the airport pick-up and a private car with a driver for the tour days.'),
      ('What does the car price include?', 'Fuel, parking, road tolls and the driver for up to 8 hours a day. It does not include entrance fees, cable cars or activities, or a tour guide, who can be added on request.'),
      ('How many people fit in the car?', 'In Vienna, a van with a driver for up to 7 people. In Prague, cars for families and coaches for larger groups. Tell us the number of travellers and bags and we choose the right vehicle.'),
@@ -69,7 +69,7 @@ P['drv'] = dict(slug='private-driver-in-europe', parent=None, fm='prague-old-tow
     seo='Private Driver in Prague, Vienna, Krakow, Paris & Amsterdam',
     desc='Private car with a driver and airport pick-up in Prague, Vienna, Krakow, Paris and Amsterdam, with no hotel booking needed. Arabic-speaking tour drivers; fuel, parking and tolls included.',
     kw='private driver in Prague', faq=q, content=(
-        '<p>Booked your own hotel and need someone to meet you at the airport and drive you on the tours? Arcadia provides a <strong>private car with a driver</strong> and airport pick-up in five European cities, with no requirement to book the hotel through us. On the Prague and Vienna day tours <strong>the driver speaks Arabic</strong>, and the price includes fuel, parking and road tolls, so there are no surprises on the road.</p>'
+        '<p>Booked your own hotel and need someone to meet you at the airport and drive you on the tours? Arcadia provides a <strong>private car with a driver</strong> and airport pick-up in five European cities, with no requirement to book the hotel through us. On the day tours you choose <strong>an Arabic speaking driver or an English speaking driver</strong>, and the price includes fuel, parking and road tolls, so there are no surprises on the road.</p>'
         + fig('prague-old-town-square', 'Old Town Square in Prague')
         + '<h2>Cities and services</h2>'
         + table(['City', 'What we provide', 'Notes'], [
@@ -78,7 +78,7 @@ P['drv'] = dict(slug='private-driver-in-europe', parent=None, fm='prague-old-tow
             ['<strong>Krakow and Zakopane</strong> (Poland)', 'Airport pick-up and drop-off, car with driver, tours of Krakow, Zakopane and the Slovak countryside', 'Arabic- or English-speaking driver, subject to availability'],
             ['<strong>Paris</strong> (France)', 'Airport pick-up and drop-off and a car with a driver', 'Car service only, no ready-made programmes'],
             ['<strong>Amsterdam</strong> (Netherlands)', 'Airport pick-up and drop-off and a car with a driver', 'Car service only, no ready-made programmes']])
-        + '<h2>Private driver in Prague: the day tours</h2><p>Eight tours to choose from according to the length of your stay, each a full day by private car:</p>'
+        + '<h2>Arabic or English speaking driver in Prague: the day tours</h2><p>Eight tours to choose from according to the length of your stay, each a full day by private car:</p>'
         + ul(['<strong>Prague Castle, Charles Bridge and the Old Town:</strong> the castle, St Vitus Cathedral and Golden Lane, then the bridge and the Astronomical Clock.',
               '<strong>Karlovy Vary:</strong> the town of hot mineral springs, with the funicular up to Diana Tower (about 130 km).',
               '<strong>Cesky Krumlov:</strong> the UNESCO-listed town on the Vltava (about 175 km, a long day).',
@@ -89,7 +89,7 @@ P['drv'] = dict(slug='private-driver-in-europe', parent=None, fm='prague-old-tow
               '<strong>River cruise and shopping in Prague:</strong> a boat on the Vltava, then Parizska Street or the outlet village.'])
         + f'<p>The full day-by-day plan is in <a href="{U["czp"]}">Czech Republic tour programmes</a>, and the destination overview in <a href="{U["cz"]}">Tourism in the Czech Republic</a>.</p>'
         + fig('vienna-stephansdom', 'Horse carriages in front of St Stephen\'s Cathedral in Vienna')
-        + '<h2>Private driver in Vienna: the day tours</h2>'
+        + '<h2>Arabic or English speaking driver in Vienna: the day tours</h2>'
         + ul(['<strong>Schonbrunn Palace and historic central Vienna:</strong> the palace and gardens, St Stephen\'s Cathedral, the Hofburg and the Graben.',
               '<strong>The Prater, the Danube Tower and shopping:</strong> the historic giant wheel, then Mariahilfer Strasse or the outlet village.',
               '<strong>The Vienna Woods and Kahlenberg hill</strong>, with the town of Baden.',
@@ -231,7 +231,7 @@ P['eu'] = dict(slug='europe-multi-country-trips', parent=None, fm='hallstatt',
 
 def route(key, slug, title, seo, desc, kw, fm, intro, summary, days, legs, why, q, msg, imgs):
     P[key] = dict(slug=slug, parent='eu', fm=fm, title=title, seo=seo, desc=desc, kw=kw, faq=q, content=(
-        intro + '<p>You travel by private car with <strong>a driver who speaks Arabic on the tours</strong>; airport transfer drivers speak English.</p>'
+        intro + '<p>You travel by private car with <strong>an Arabic or English speaking driver on the tours</strong>, as you prefer; airport transfer drivers speak English.</p>'
         + table(['Duration', 'Nights', 'Airports', 'Tour days'], [summary]) + fig(fm, imgs[0])
         + '<h2>Who is this route for?</h2>' + ul(why)
         + '<h2>The route day by day</h2>' + table(['Day', 'City', 'Programme'], days)
@@ -280,10 +280,10 @@ route('all3', 'poland-czech-republic-austria', 'Poland, Czech Republic and Austr
       'Hello Arcadia, I would like the price of the 13-day Poland, Czech Republic and Austria programme', ['Salzburg and Hohensalzburg fortress', 'vienna-prater', 'The Prater giant wheel in Vienna'])
 
 DESC = {
-    'drv': 'Private car with a driver and airport pick-up in Prague, Vienna, Krakow, Paris and Amsterdam. Arabic-speaking tour drivers; fuel, parking and tolls included.',
-    'cz': 'Czech Republic holidays for Gulf families: Prague, Karlovy Vary and Cesky Krumlov by private car with an Arabic-speaking tour driver, with a 6-day plan.',
-    'czp': 'A 6-day Prague itinerary day by day: Prague Castle, Karlovy Vary, Cesky Krumlov and a river cruise, by private car with an Arabic-speaking driver.',
-    'at': 'Austria for Gulf families: Vienna by private van with an Arabic-speaking tour driver, Schonbrunn, the Prater, and day trips to Hallstatt and Salzburg.',
+    'drv': 'Private car with a driver and airport pick-up in Prague, Vienna, Krakow, Paris and Amsterdam. Arabic or English speaking driver; fuel and tolls included.',
+    'cz': 'Czech Republic holidays for Gulf families: Prague, Karlovy Vary and Cesky Krumlov by private car with an Arabic or English speaking driver.',
+    'czp': 'A 6-day Prague itinerary day by day: Prague Castle, Karlovy Vary, Cesky Krumlov and a river cruise, with an Arabic or English speaking driver.',
+    'at': 'Austria for Gulf families: Vienna by private van with an Arabic or English speaking driver, Schonbrunn, the Prater, Hallstatt and Salzburg.',
     'eu': 'Multi-country Europe trips: Poland and the Czech Republic in 11 days, the Czech Republic and Austria in 8, or all three in 13, by private car.',
     'plcz': 'An 11-day Poland and Czech Republic itinerary: Krakow, Zakopane and the Slovak countryside, then Prague and Karlovy Vary, by private car.',
     'czat': 'An 8-day Czech Republic and Austria itinerary: Prague, Karlovy Vary and Cesky Krumlov, then Vienna, Schonbrunn and the Prater, by private car.',
@@ -292,15 +292,13 @@ DESC = {
 
 
 def fix(t):
-    # A site snippet rewrites the exact phrase "Arabic-speaking" to "English-speaking" on English pages,
-    # so the claim is worded as "speaks Arabic" instead.
-    for a, b in [('an <strong>Arabic-speaking driver on the tours</strong>', 'a <strong>driver who speaks Arabic on the tours</strong>'),
-                 ('an Arabic-speaking tour driver', 'a tour driver who speaks Arabic'),
-                 ('an Arabic-speaking driver', 'a driver who speaks Arabic'),
-                 ('Arabic-speaking tour drivers; fuel', 'Tour drivers speak Arabic; fuel'),
-                 ('Arabic-speaking tour drivers', 'tour drivers who speak Arabic'),
-                 ('Arabic-speaking driver on tours', 'Driver speaks Arabic on tours'),
-                 ('Arabic- or English-speaking driver, subject to availability', 'Driver speaks Arabic or English, subject to availability')]:
+    # A site snippet (WPCode 3863) rewrites the exact hyphenated phrase "Arabic-speaking" to "English-speaking" on
+    # English pages. Owner's decision (2 Dec 2026): offer both languages, so the pages say
+    # "Arabic or English speaking driver" (no hyphen), which the snippet leaves intact and matches both searches.
+    for a, b in [('Arabic- or English-speaking driver, subject to availability', 'Arabic or English speaking driver, confirmed when you book'),
+                 ('an Arabic-speaking tour driver', 'an Arabic or English speaking driver'),
+                 ('Arabic-speaking tour drivers', 'Arabic or English speaking drivers'),
+                 ('Arabic-speaking', 'Arabic or English speaking')]:
         t = t.replace(a, b)
     assert 'arabic-speaking' not in t.lower(), t[:80]
     return t
