@@ -2935,5 +2935,27 @@
    "inbound_links": "p.arcadia-read-also (\"من المدونة\" / \"From the blog\") inserted before the FAQ on pages 8819, 8823, 8820, 8821, 8826, 8822 and their EN versions 8844, 8860, 8848, 8852, 8872, 8856; generators updated to match",
    "publishing_note": "for posts, the block-editor editPost({content}) call saved an empty body on the five EN posts (it worked for pages). Content was then set through REST. When creating a Polylang translation of a post, set the content through REST after the editor save and check its length."
   }
+ },
+ "europe_review_notes_2026-12-02": {
+  "source": "owner's review notes on the Europe and Poland pages (pasted in chat)",
+  "already_in_place": "Poland programmes page (593 / 2574) already served 3 Krakow + 4 Zakopane + 2 Krakow with no free day to desktop and mobile visitors; the reviewer saw an older copy",
+  "applied (16 Europe pages re-posted from gen_ar.py / gen_en.py, commit 3b1e9ac)": {
+   "13-day page AR+EN": "intro now \"starts in Krakow, then the mountains of Zakopane\"",
+   "three route pages AR+EN": "new line under the intro: \"سائق يتكلم العربية في الجولات\" / \"a driver who speaks Arabic on the tours\"; airport transfer drivers speak English",
+   "shared inclusions block (Czech hub, Czech programmes, Austria, Europe hub, three routes) AR+EN": "\"الرحلات الطويلة تُسعّر كرحلة يوم كامل\" / \"Long day trips are priced as full-day trips\"",
+   "visa sentence AR": "\"نرسل لكم تأكيد حجز الفندق وبرنامج الرحلة لترفقوهما بطلب التأشيرة\"",
+   "11-day page AR+EN": "Slovak countryside described as a day tour from Zakopane, not \"on the way\"",
+   "titles": {
+    "EN driver page": "Private Driver in Prague, Vienna, Krakow, Paris & Amsterdam (59)",
+    "AR Czech hub": "السياحة في التشيك للعوائل: براغ وكارلوفي فاري وتشيسكي كروملوف (61)",
+    "note": "brand suffix dropped on both to stay within the length limit"
+   }
+  },
+  "poland_programmes_links": "593 AR and 2574 EN: section.arcadia-europe-links appended (Poland+Czech 11 days, three countries 13 days, Europe hub)",
+  "en_menu": "menu item 3494 \"Destinations\": url \"#\" -> /en/destinations-en/ (same as the Arabic item 3315 -> /destinations/)",
+  "english_driver_wording": "the rewrite of \"Arabic-speaking\" on /en/ pages comes from WPCode snippet 3863 \"EN Guides Wording (English-speaking)\" (full-page output buffer, str_ireplace). Left unchanged; the EN pages say \"a driver who speaks Arabic on the tours\" instead of the hyphenated phrase the reviewer suggested.",
+  "checked_no_change": "\"Scroll to Top\" is screen-reader-only text of the theme button and the chat webhook URL is only the src of a hidden iframe; neither is visible text",
+  "open_question": "driver page says Krakow/Zakopane driver speaks Arabic or English subject to availability, while the route pages that include Poland now say the driver speaks Arabic on the tours",
+  "caches": "LiteSpeed Purge All + Cloudflare Purge Everything; all items verified on the live pages"
  }
 }
