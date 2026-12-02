@@ -52,7 +52,7 @@ def faq_ld(qs):
     return '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qs]}, ensure_ascii=False) + '</script>'
 
 
-INCLUDES = ul(['Airport meet-and-greet and departure transfer.', 'A private car with a driver on tour days, up to 8 hours a day; the price includes fuel, parking and road tolls.', 'Transfers between cities and countries by private car.', 'Hotels to suit your budget (or no hotel, if you have booked your own stay).'])
+INCLUDES = ul(['Airport meet-and-greet and departure transfer.', 'A private car with a driver on tour days, up to 8 hours a day; the price includes fuel, parking and road tolls. Long day trips are priced as full-day trips.', 'Transfers between cities and countries by private car.', 'Hotels to suit your budget (or no hotel, if you have booked your own stay).'])
 EXCLUDES = ul(['Flight tickets and visas.', 'Entrance fees, cable cars and activities.', 'Internet SIM card.', 'A tour guide (available on request).'])
 SCOPE = f'<h2>What is included and what is not</h2><div class="arcadia-service-scope"><h3>Included</h3>{INCLUDES}<h3>Not included</h3>{EXCLUDES}</div><p>We do not publish prices on programme pages; we send the price once we know your dates, the number of travellers and the hotel level. Every programme can be adjusted to your wishes.</p>'
 VISA = 'The Czech Republic, Austria and Poland are all in the Schengen area, so one Schengen visa covers several countries in the same trip. UAE citizens are visa-exempt; other Gulf citizens apply several weeks before travel. We provide the hotel confirmations and itinerary that support the application; visa issuance is not part of our services.'
@@ -66,7 +66,7 @@ q = [('Does the driver speak Arabic?', 'On the day tours in Prague and Vienna th
      ('Can the car take us between countries?', 'Yes. We drive you by private car from Zakopane to Prague (about 540 km) and from Prague to Vienna (about 330 km) within one trip and one Schengen visa.')]
 P['drv'] = dict(slug='private-driver-in-europe', parent=None, fm='prague-old-town-square',
     title='Private Driver in Europe: Prague, Vienna, Krakow, Paris and Amsterdam',
-    seo='Private Driver in Prague, Vienna, Paris, Amsterdam | Arcadia',
+    seo='Private Driver in Prague, Vienna, Krakow, Paris & Amsterdam',
     desc='Private car with a driver and airport pick-up in Prague, Vienna, Krakow, Paris and Amsterdam, with no hotel booking needed. Arabic-speaking tour drivers; fuel, parking and tolls included.',
     kw='private driver in Prague', faq=q, content=(
         '<p>Booked your own hotel and need someone to meet you at the airport and drive you on the tours? Arcadia provides a <strong>private car with a driver</strong> and airport pick-up in five European cities, with no requirement to book the hotel through us. On the Prague and Vienna day tours <strong>the driver speaks Arabic</strong>, and the price includes fuel, parking and road tolls, so there are no surprises on the road.</p>'
@@ -231,7 +231,8 @@ P['eu'] = dict(slug='europe-multi-country-trips', parent=None, fm='hallstatt',
 
 def route(key, slug, title, seo, desc, kw, fm, intro, summary, days, legs, why, q, msg, imgs):
     P[key] = dict(slug=slug, parent='eu', fm=fm, title=title, seo=seo, desc=desc, kw=kw, faq=q, content=(
-        intro + table(['Duration', 'Nights', 'Airports', 'Tour days'], [summary]) + fig(fm, imgs[0])
+        intro + '<p>You travel by private car with <strong>a driver who speaks Arabic on the tours</strong>; airport transfer drivers speak English.</p>'
+        + table(['Duration', 'Nights', 'Airports', 'Tour days'], [summary]) + fig(fm, imgs[0])
         + '<h2>Who is this route for?</h2>' + ul(why)
         + '<h2>The route day by day</h2>' + table(['Day', 'City', 'Programme'], days)
         + '<h2>Transfers between the cities</h2>' + ul(legs) + fig(imgs[1], imgs[2])
@@ -246,7 +247,7 @@ route('plcz', 'poland-and-czech-republic', 'Poland and Czech Republic in 11 Days
       'Poland and Czech Republic 11-Day Itinerary by Car | Arcadia',
       'An 11-day Poland and Czech Republic itinerary: Krakow, Zakopane and the Slovak countryside, then Prague, Karlovy Vary and Cesky Krumlov, by private car with a driver.',
       'Poland and Czech Republic itinerary', 'cesky-krumlov',
-      '<p>The <strong>Poland and Czech Republic programme</strong> combines the mountains and lodges of Zakopane with historic Prague in one trip: 11 days and 10 nights by private car from Krakow to Zakopane and on to Prague. A day in the Slovak countryside on the way means three countries on one visa.</p>',
+      '<p>The <strong>Poland and Czech Republic programme</strong> combines the mountains and lodges of Zakopane with historic Prague in one trip: 11 days and 10 nights by private car from Krakow to Zakopane and on to Prague. A day tour from Zakopane to the Slovak countryside means three countries on one visa.</p>',
       ['11 days / 10 nights', '2 Krakow + 4 Zakopane + 4 Prague', 'In: Krakow airport, out: Prague airport', '8'],
       PL + [['8', 'Prague', 'Prague Castle, Charles Bridge and the Old Town'], ['9', 'Prague', 'Karlovy Vary, the town of hot springs'], ['10', 'Prague', 'Cesky Krumlov, the historic town'], ['11', 'Prague', 'Transfer to Prague airport and departure']],
       ['Krakow airport to the hotel in Krakow: meet-and-greet and transfer.', 'Krakow to Zakopane: about 110 km, with a tour the same day.', 'Zakopane to Prague: about 540 km, about 6 hours with a stop for lunch and rest.'],
@@ -270,7 +271,7 @@ route('all3', 'poland-czech-republic-austria', 'Poland, Czech Republic and Austr
       'Poland, Czech Republic and Austria 13-Day Trip | Arcadia',
       'A 13-day Poland, Czech Republic and Austria programme: Krakow and Zakopane, Prague and Karlovy Vary, then Vienna, by private car between the three countries on one Schengen visa.',
       'Poland Czech Republic Austria 13 days', 'salzburg',
-      '<p>The <strong>Poland, Czech Republic and Austria programme</strong> is our most complete Europe trip: 13 days and 12 nights that start in the mountains of Zakopane, pass through Prague and end in Vienna. Four cities and three countries (plus a day in the Slovak countryside) by private car on one Schengen visa.</p>',
+      '<p>The <strong>Poland, Czech Republic and Austria programme</strong> is our most complete Europe trip: 13 days and 12 nights that start in Krakow, continue to the mountains of Zakopane, pass through Prague and end in Vienna. Four cities and three countries (plus a day in the Slovak countryside) by private car on one Schengen visa.</p>',
       ['13 days / 12 nights', '2 Krakow + 4 Zakopane + 3 Prague + 3 Vienna', 'In: Krakow airport, out: Vienna airport', '9'],
       PL + [['8', 'Prague', 'Prague Castle, Charles Bridge and the Old Town'], ['9', 'Prague', 'Karlovy Vary, the town of hot springs'], ['10', 'Vienna', 'Transfer to Vienna and a free evening'], ['11', 'Vienna', 'Schonbrunn Palace and historic central Vienna'], ['12', 'Vienna', 'The Prater, the Danube Tower and shopping'], ['13', 'Vienna', 'Transfer to Vienna airport and departure']],
       ['Krakow to Zakopane: about 110 km, with a tour the same day.', 'Zakopane to Prague: about 540 km, about 6 hours with a lunch stop.', 'Prague to Vienna: about 330 km, about 4 hours.'],
