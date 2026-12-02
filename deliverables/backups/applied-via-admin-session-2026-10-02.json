@@ -2977,8 +2977,12 @@
   "arabic_home (18)": {
    "owner_decision (3 Dec)": "restore all destinations on the Arabic home page",
    "applied": "Elementor html widget 455cf1b: four cards added after Russia (Poland, Czech Republic, Uzbekistan, China), cloned from the Russia card with the images used on the destinations page, each linking to its hub; hero line and section description now list the six destinations; stat \"وجهتان سياحيتان\" -> \"6 وجهات سياحية\". Czech card link text set to \"استكشف برامج التشيك ←\" because the site script that relabels the cards does not know the Czech card.",
-   "not_changed": "the page SEO title still reads \"أركاديا السياحية | رحلات كازاخستان وروسيا للعائلات\" (titles are not to be changed without the owner)",
-   "snapshot_before": "deliverables/backups/destinations-pages-before-2026-12-03/home-ar-live.html"
+   "snapshot_before": "deliverables/backups/destinations-pages-before-2026-12-03/home-ar-live.html",
+   "seo_title (owner asked on 3 Dec)": {
+    "old": "أركاديا السياحية | رحلات كازاخستان وروسيا للعائلات",
+    "new": "رحلات أركاديا: كازاخستان وروسيا وبولندا والتشيك وأوزبكستان والصين (65 chars; _yoast_wpseo_title on page 18)",
+    "description": "unchanged; it lists Kazakhstan, Russia, Poland and Uzbekistan, not the Czech Republic or China"
+   }
   },
   "explore_more_block": "WPCode snippet 3849 \"Internal Linking — cornerstone block\": added 8819 => \"السياحة في التشيك\" after Poland in the Arabic list and 8844 => \"Tourism in the Czech Republic\" in the English list. The block shows at the bottom of every page (the site footer itself has only the copyright line).",
   "czech_hub (8819 AR, 8844 EN)": "new section.arcadia-hub-nav after the first image: seven cards to the programmes page, the two Prague articles, the driver page and the three combined routes (generators updated, commit 5b4ec3d)",
