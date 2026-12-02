@@ -2964,5 +2964,22 @@
    "source_commit": "b15906b",
    "caches": "LiteSpeed + Cloudflare purged; verified live"
   }
+ },
+ "czech_standalone_destination_2026-12-03": {
+  "owner_instruction": "make the Czech Republic a standalone destination like Poland, not under the Europe menu; no URL changes, no page deletions, no title or approved-content changes, no prices; same in Arabic and English",
+  "urls_changed": "none",
+  "menus": {
+   "AR menu 17": "item 8836 \"السياحة في التشيك\" moved from under \"أوروبا\" to top level right after Poland (order 5); new children 8966 برامج سياحية في التشيك (page 8823), 8967 دليل براغ للعوائل (post 8892), 8968 رحلات يوم من براغ (post 8893); \"أوروبا\" 8835 now order 9 with Austria, multi-country trips and driver; later items shifted by 3",
+   "EN menu 270": "item 8877 \"Tourism in the Czech Republic\" moved to top level after Poland (order 12); new children 8969 (page 8860), 8970 (post 8897), 8971 (post 8901); \"Europe\" 8876 now order 16; later items shifted by 3"
+  },
+  "destinations_pages (3629 AR, 3760 EN)": "the card grid inside the Elementor text widget had lost its card wrappers: each card rendered as two separate grid cells (image, then text next to the wrong image) and nothing linked to the hubs. Rebuilt as six real cards (div.arcadia-dest-card), each with the image area and the \"اكتشف المزيد / Discover More\" text linking to its hub; new Czech card after Poland (image media 8808, no price: \"تواصل للسعر\" / \"Contact for Price\"); grid min column 340px -> 300px so cards fit phones. Texts of the five existing cards unchanged. Snapshots of the pages before the change: deliverables/backups/destinations-pages-before-2026-12-03/",
+  "english_home (2468)": "new arc-card \"Tourism in the Czech Republic\" after the Poland card",
+  "arabic_home (18)": "NOT changed: it currently shows only two destination cards (Kazakhstan, Russia), the stat \"وجهتان سياحيتان\" and \"متخصصون في الرحلات السياحية إلى كازاخستان وروسيا\"; there is no Poland or Uzbekistan card to mirror. Waiting for the owner to say whether to add the Czech card only or to restore all destinations there.",
+  "explore_more_block": "WPCode snippet 3849 \"Internal Linking — cornerstone block\": added 8819 => \"السياحة في التشيك\" after Poland in the Arabic list and 8844 => \"Tourism in the Czech Republic\" in the English list. The block shows at the bottom of every page (the site footer itself has only the copyright line).",
+  "czech_hub (8819 AR, 8844 EN)": "new section.arcadia-hub-nav after the first image: seven cards to the programmes page, the two Prague articles, the driver page and the three combined routes (generators updated, commit 5b4ec3d)",
+  "breadcrumbs": "Code Snippets snippet 27 \"Arcadia Czech Section Breadcrumbs\" (front-end, source deliverables/europe-2026-12/snippet-czech-breadcrumbs.php): Home > Czech hub > article for posts 8892, 8893, 8897, 8901, and the hub shown under its short name, in the visible Astra trail and the Yoast BreadcrumbList schema. Other posts (Vienna, Hallstatt, route) keep the default trail.",
+  "unchanged": "Europe section keeps Austria, multi-country trips and the driver page; Austria not separated; sitemap unchanged (no new URLs)",
+  "caches": "Elementor Clear Files & Data, LiteSpeed Purge All, Cloudflare Purge Everything",
+  "crawl": "632 رابطاً كلها سليمة (200)، لا روابط داخلية مكسورة، عنوان H1 واحد في كل صفحة، لا أخطاء PHP، hreflang 611 زوجاً بلا مشاكل، رقم ليلى في كل الصفحات."
  }
 }
