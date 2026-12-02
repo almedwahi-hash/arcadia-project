@@ -319,6 +319,25 @@ DESC = {
 }
 for k, d in DESC.items():
     P[k]['desc'] = d
+# Section navigation on the Czech hub: the Czech Republic is a standalone destination since 3 Dec 2026,
+# so its hub links to every page of the section the way the Poland hub does.
+def hubnav(title, more, cards):
+    c = ''.join(f'<div style="background:#fff;border:1px solid #d7e0e8;border-radius:14px;padding:18px 20px"><h3 style="margin:0 0 6px;font-size:1.1em"><a href="{u}" style="color:{NAVY};text-decoration:none">{t}</a></h3><p style="margin:0 0 8px;color:#52606d;line-height:1.7;font-size:.95em">{d}</p><a href="{u}" style="color:#2E75B6;font-weight:700;text-decoration:none">{more}</a></div>' for t, d, u in cards)
+    return f'<section class="arcadia-hub-nav" style="margin:26px 0"><h2>{title}</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">{c}</div></section>'
+
+
+NAV = hubnav('اكتشف كل ما تحتاجه عن السياحة في التشيك', 'اعرف أكثر ←', [
+    ('برامج سياحية في التشيك', 'برنامج براغ 6 أيام يوماً بيوم، مع الجولات التي يمكن إضافتها.', U['czp']),
+    ('دليل براغ للعوائل', 'أهم الأماكن، كم يوماً تكفي، أين تسكنون، والأكل الحلال.', S + 'prague-family-guide/'),
+    ('رحلات يوم من براغ', 'كارلوفي فاري وتشيسكي كروملوف ودرسدن، مع المسافات ومدة كل رحلة.', S + 'prague-day-trips/'),
+    ('سيارة مع سائق في براغ', 'لمن حجز فندقه بنفسه: استقبال المطار وسيارة خاصة لأيام الجولات.', U['drv']),
+    ('بولندا والتشيك، 11 يوماً', 'كراكوف وزاكوباني ثم براغ في رحلة واحدة.', U['plcz']),
+    ('التشيك والنمسا، 8 أيام', 'براغ وفيينا بسيارة خاصة بين العاصمتين.', U['czat']),
+    ('بولندا والتشيك والنمسا، 13 يوماً', 'الخط الكامل من كراكوف إلى فيينا.', U['all3']),
+])
+assert P['cz']['content'].count('</figure>') >= 1
+P['cz']['content'] = P['cz']['content'].replace('</figure>', '</figure>' + NAV, 1)
+
 # "From the blog" line before the FAQ (added on the site on 2 Dec 2026 after the articles were published)
 BLOG = {'prague': ('prague-family-guide/', 'دليل براغ للعوائل'), 'trips': ('prague-day-trips/', 'رحلات يوم من براغ'), 'vienna': ('vienna-family-guide/', 'دليل فيينا للعوائل'),
         'hall': ('hallstatt-salzburg-from-vienna/', 'هالشتات وسالزبورغ من فيينا'), 'route': ('poland-czech-austria-route/', 'أفضل خط سير بين بولندا والتشيك والنمسا')}

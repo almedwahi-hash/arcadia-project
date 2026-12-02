@@ -304,6 +304,25 @@ def fix(t):
     return t
 
 
+# Section navigation on the Czech hub: the Czech Republic is a standalone destination since 3 Dec 2026,
+# so its hub links to every page of the section the way the Poland hub does.
+def hubnav(title, more, cards):
+    c = ''.join(f'<div style="background:#fff;border:1px solid #d7e0e8;border-radius:14px;padding:18px 20px"><h3 style="margin:0 0 6px;font-size:1.1em"><a href="{u}" style="color:{NAVY};text-decoration:none">{t}</a></h3><p style="margin:0 0 8px;color:#52606d;line-height:1.7;font-size:.95em">{d}</p><a href="{u}" style="color:#2E75B6;font-weight:700;text-decoration:none">{more}</a></div>' for t, d, u in cards)
+    return f'<section class="arcadia-hub-nav" style="margin:26px 0"><h2>{title}</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">{c}</div></section>'
+
+
+NAV = hubnav('Explore and plan your Czech Republic trip', 'Learn more →', [
+    ('Czech Republic tour programmes', 'Prague in 6 days, day by day, with the tours you can add.', U['czp']),
+    ('Prague for families', 'The main sights, how many days you need, where to stay and halal food.', S + 'prague-for-families/'),
+    ('Day trips from Prague', 'Karlovy Vary, Cesky Krumlov and Dresden, with distances and timing.', S + 'day-trips-from-prague/'),
+    ('Private driver in Prague', 'For travellers who booked their own hotel: airport pick-up and a private car for the tour days.', U['drv']),
+    ('Poland and the Czech Republic, 11 days', 'Krakow and Zakopane, then Prague, in one trip.', U['plcz']),
+    ('The Czech Republic and Austria, 8 days', 'Prague and Vienna by private car between the two capitals.', U['czat']),
+    ('Poland, the Czech Republic and Austria, 13 days', 'The full route from Krakow to Vienna.', U['all3']),
+])
+assert P['cz']['content'].count('</figure>') >= 1
+P['cz']['content'] = P['cz']['content'].replace('</figure>', '</figure>' + NAV, 1)
+
 # "From the blog" line before the FAQ (added on the site on 2 Dec 2026 after the articles were published)
 BLOG = {'prague': ('prague-for-families/', 'Prague for families'), 'trips': ('day-trips-from-prague/', 'Day trips from Prague'), 'vienna': ('vienna-for-families/', 'Vienna for families'),
         'hall': ('hallstatt-and-salzburg-from-vienna/', 'Hallstatt and Salzburg from Vienna'), 'route': ('poland-czech-republic-austria-route/', 'The best route between Poland, the Czech Republic and Austria')}
