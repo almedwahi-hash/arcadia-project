@@ -309,6 +309,7 @@ for k, v in P.items():
     v['desc'] = DESC[k]
     for f in ('title', 'seo', 'desc', 'content'):
         v[f] = fix(v[f])
+    v['faq'] = [(fix(q), fix(x)) for q, x in v['faq']]
     assert len(v['desc']) <= 158 and len(v['seo']) <= 65, k
     v['content'] ='<!-- arcadia-europe-2026-12 -->\n<article class="arcadia-europe-2026" lang="en" dir="ltr">\n' + v['content'] + '\n</article>\n' + faq_ld(v['faq'])
     v.pop('faq')
