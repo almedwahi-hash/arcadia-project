@@ -2955,7 +2955,14 @@
   "en_menu": "menu item 3494 \"Destinations\": url \"#\" -> /en/destinations-en/ (same as the Arabic item 3315 -> /destinations/)",
   "english_driver_wording": "the rewrite of \"Arabic-speaking\" on /en/ pages comes from WPCode snippet 3863 \"EN Guides Wording (English-speaking)\" (full-page output buffer, str_ireplace). Left unchanged; the EN pages say \"a driver who speaks Arabic on the tours\" instead of the hyphenated phrase the reviewer suggested.",
   "checked_no_change": "\"Scroll to Top\" is screen-reader-only text of the theme button and the chat webhook URL is only the src of a hidden iframe; neither is visible text",
-  "open_question": "driver page says Krakow/Zakopane driver speaks Arabic or English subject to availability, while the route pages that include Poland now say the driver speaks Arabic on the tours",
-  "caches": "LiteSpeed Purge All + Cloudflare Purge Everything; all items verified on the live pages"
+  "caches": "LiteSpeed Purge All + Cloudflare Purge Everything; all items verified on the live pages",
+  "driver_language_decision": {
+   "owner": "offer both: people who search in English for an Arabic driver and people who want an English-speaking driver should both find the option",
+   "english": "pages 8844, 8848, 8856, 8860, 8864, 8868, 8872 and posts 8897, 8901, 8905 now say \"Arabic or English speaking driver\" (no hyphen, so WPCode snippet 3863 does not rewrite it); driver page H2s \"Arabic or English speaking driver in Prague / Vienna\"; FAQ \"Does the driver speak Arabic or English?\"; descriptions of the driver, Czech hub, Czech programmes and Austria pages updated",
+   "arabic": "driver page 8822 (FAQ and Krakow/Zakopane row) and the three route pages 8824-8826: Arabic on the tours, or an English-speaking driver if preferred; Krakow/Zakopane \"Arabic or English as you prefer, confirmed at booking\"",
+   "closes": "the open question about the Poland driver and the question about exempting Europe pages from snippet 3863 (snippet left unchanged)",
+   "source_commit": "b15906b",
+   "caches": "LiteSpeed + Cloudflare purged; verified live"
+  }
  }
 }
