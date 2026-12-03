@@ -3074,5 +3074,30 @@
   "schema": "checked on both pages: JSON-LD parses and contains no prices and no old itinerary",
   "unchanged": "the cost articles (AR /poland-family-trip-cost/ and the two English cost guides)",
   "caches": "Elementor, LiteSpeed, Cloudflare purged; verified as an anonymous phone visitor"
+ },
+ "search_console_indexing_done_2026-12-03": {
+  "when": "3 Dec 2026, about 02:45-03:15 local, after the daily quota window reopened",
+  "result": "all 15 leftover URLs are handled: 10 indexing requests accepted, 5 URLs were already indexed",
+  "requested (Indexing requested)": [
+   "/رحلات-اوروبا/بولندا-التشيك-النمسا/",
+   "/en/tourism-in-czech-republic/czech-republic-tour-programmes/",
+   "/en/europe-multi-country-trips/poland-and-czech-republic/",
+   "/en/europe-multi-country-trips/czech-republic-and-austria/",
+   "/en/europe-multi-country-trips/poland-czech-republic-austria/",
+   "/en/prague-for-families/",
+   "/en/day-trips-from-prague/",
+   "/en/vienna-for-families/",
+   "/en/hallstatt-and-salzburg-from-vienna/",
+   "/en/poland-czech-republic-austria-route/"
+  ],
+  "already_indexed (URL is on Google, no request spent)": [
+   "/prague-family-guide/",
+   "/prague-day-trips/",
+   "/vienna-family-guide/",
+   "/hallstatt-salzburg-from-vienna/",
+   "/poland-czech-austria-route/"
+  ],
+  "notes": "/en/vienna-for-families/ returned \"Oops! Something went wrong\" twice and was accepted on the third try; the page itself answers 200 with index,follow and a self canonical. /en/hallstatt-and-salzburg-from-vienna/ showed \"URL is on Google\" a few minutes after its request. Inspect each URL before requesting: Google had indexed the Arabic articles on its own after the sitemap resubmission.",
+  "open": "nothing left to request for the Europe pages and articles; re-check coverage of the ten requested URLs in a few days"
  }
 }
